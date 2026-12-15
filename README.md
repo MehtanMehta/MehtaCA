@@ -17,7 +17,7 @@ templates/insight-post.html    Template for a new article
 img/favicon.svg
 ```
 
-Links use root paths (`/about/`), so preview through a local server, not by double-clicking a file:
+Links are relative (`../about/`), so the site works at a domain root or in a sub-folder such as `mehtainsol.com/MehtaCA/`. The one exception is `404.html`, which has `<base href="/MehtaCA/">`: change it if the site moves. Folder links need a web server, so preview through a local one rather than by double-clicking a file:
 
 ```
 python -m http.server 8000      # then open http://localhost:8000

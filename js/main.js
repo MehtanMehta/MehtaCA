@@ -15,6 +15,12 @@
     phone: '+91 22 6611 9696'
   };
 
+  // Site root, worked out from this script's own address, so links work when the site sits in a sub-folder.
+  var BASE = (function () {
+    var s = document.currentScript && document.currentScript.src;
+    return s ? s.replace(/js\/main\.js(\?.*)?$/, '') : '/';
+  })();
+
   var DISCLAIMER_COOKIE = 'mka_disclaimer';
   var CONSENT_COOKIE = 'mka_consent';
 
@@ -66,7 +72,7 @@
         acceptDisclaimer();
         var msg = btn.closest('[data-gate-scope]') && $('[data-gate-msg]', btn.closest('[data-gate-scope]'));
         if (msg && !gate) msg.textContent = 'Thank you. You may now browse the website.';
-        if (btn.hasAttribute('data-gate-redirect')) location.href = '/';
+        if (btn.hasAttribute('data-gate-redirect')) location.href = BASE;
       });
     });
     $all('[data-gate-decline]').forEach(function (btn) {
@@ -241,7 +247,7 @@
   function postCard(p, withAuthor) {
     return '<article class="card">' +
       '<p class="post-cat">' + esc(p.category) + '</p>' +
-      '<h3><a href="/insights/' + esc(p.slug) + '/">' + esc(p.title) + '</a></h3>' +
+      '<h3><a href="' + BASE + 'insights/' + esc(p.slug) + '/">' + esc(p.title) + '</a></h3>' +
       '<p class="post-meta"><time datetime="' + esc(p.date) + '">' + fmtDate(p.date) + '</time>' +
       (withAuthor && p.author ? '<span>' + esc(p.author) + '</span>' : '') +
       (withAuthor && p.readingTime ? '<span>' + esc(p.readingTime) + ' min read</span>' : '') + '</p>' +
@@ -330,7 +336,7 @@
     box.setAttribute('role', 'region');
     box.setAttribute('aria-label', 'Cookie consent');
     box.innerHTML = '<p>We would like to use analytics cookies to understand how this site is used. ' +
-      'They are set only if you accept. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>' +
+      'They are set only if you accept. See our <a href="' + BASE + 'privacy-policy/">Privacy Policy</a>.</p>' +
       '<div class="btn-row" style="margin-top:0"><button type="button" class="btn btn-primary" data-c="yes">Accept</button>' +
       '<button type="button" class="btn btn-outline" data-c="no">Decline</button></div>';
     document.body.appendChild(box);
