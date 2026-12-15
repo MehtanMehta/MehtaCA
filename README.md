@@ -23,7 +23,7 @@ Links are relative (`../about/`), so the site works at a domain root or in a sub
 python -m http.server 8000      # then open http://localhost:8000
 ```
 
-The disclaimer gate is remembered in the `mka_disclaimer` cookie. To see it again, clear cookies for the site.
+The Disclaimer page is linked in the footer of every page. There is no pop-up on first visit.
 
 ## Before launch
 
