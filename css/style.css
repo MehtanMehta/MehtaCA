@@ -100,7 +100,7 @@ li { margin-bottom: .35em; }
 .nav-cta { padding-top: 16px; border-bottom: 0 !important; }
 .nav-cta .btn { display: block; color: var(--white); }
 
-@media (min-width: 1024px) {
+@media (min-width: 1280px) {
   .nav-toggle { display: none; }
   .main-nav { display: block; position: static; border: 0; max-height: none; overflow: visible; }
   .nav-list { display: flex; align-items: center; gap: 2px; padding: 0; }
@@ -292,3 +292,18 @@ input:focus, select:focus, textarea:focus { border-color: var(--navy); outline: 
 .whatsapp-btn svg { width: 30px; height: 30px; }
 .cookie-banner { margin-bottom: 76px; }
 @media print { .whatsapp-btn { display: none !important; } }
+
+/* "Affiliated with Mehta & Mehta" label after the Contact us button */
+.nav-list .nav-affiliation { border-bottom: 0; }
+.nav-list .nav-affiliation a { padding: 14px 0 4px; font-family: var(--serif); font-weight: 700; color: var(--navy); font-size: 1rem; line-height: 1.2; }
+.nav-list .nav-affiliation a span { display: block; font-family: var(--font); font-weight: 600; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-text); margin-bottom: 2px; }
+.nav-list .nav-affiliation a:hover { color: var(--navy-light); }
+@media (min-width: 1280px) {
+  .nav-list .nav-affiliation { margin-left: 14px; padding-left: 14px; border-left: 1px solid var(--line); }
+  .nav-list .nav-affiliation a { padding: 4px 0; font-size: .95rem; white-space: nowrap; }
+}
+.site-header .container, .topbar .container { max-width: 1320px; }
+@media (min-width: 1280px) {
+  .logo-name, .nav-list a, .dropdown-btn, .nav-cta .btn { white-space: nowrap; }
+  .nav-list a, .dropdown-btn { padding-left: 10px; padding-right: 10px; }
+}

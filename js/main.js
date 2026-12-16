@@ -111,7 +111,7 @@
     });
   });
   document.addEventListener('click', function (e) {
-    if (window.matchMedia('(min-width: 1024px)').matches && !e.target.closest('.has-dropdown')) closeDrops();
+    if (window.matchMedia('(min-width: 1280px)').matches && !e.target.closest('.has-dropdown')) closeDrops();
   });
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
