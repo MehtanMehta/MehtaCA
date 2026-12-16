@@ -78,7 +78,7 @@ li { margin-bottom: .35em; }
 .site-header .container { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 16px; }
 .logo { display: flex; flex-direction: column; text-decoration: none; line-height: 1.15; color: var(--navy); }
 .logo-name { font-family: var(--serif); font-weight: 700; font-size: 1.15rem; }
-.logo-sub { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); font-weight: 600; }
+.logo-sub { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: #E8B931; font-weight: 600; }
 .nav-toggle { display: inline-flex; align-items: center; gap: 8px; background: none; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 12px; font: inherit; color: var(--navy); cursor: pointer; }
 .nav-toggle-bars, .nav-toggle-bars::before, .nav-toggle-bars::after { display: block; width: 18px; height: 2px; background: currentColor; position: relative; }
 .nav-toggle-bars::before, .nav-toggle-bars::after { content: ""; position: absolute; left: 0; }
